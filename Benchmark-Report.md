@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-07T23:41:48.670Z · v3.23.17
+> Auto-generated on 2026-03-08T00:13:50.503Z · v3.23.18
 
 | Metric | Value |
 |--------|-------|
@@ -102,7 +102,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | DATA | 74 | 19 | 1 | 95.0% | 5.0% |
 | DB | 29 | 4 | 1 | 80.0% | 20.0% |
 | DEPS | 11 | 6 | 2 | 75.0% | 25.0% |
-| DOC | 57 | 2 | 21 | 8.7% | 91.3% |
+| DOC | 2 | 2 | 0 | 100.0% | 0.0% |
 | ERR | 50 | 9 | 3 | 75.0% | 25.0% |
 | ETHICS | 3 | 1 | 0 | 100.0% | 0.0% |
 | FW | 9 | 1 | 0 | 100.0% | 0.0% |
@@ -110,7 +110,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | IAC | 21 | 20 | 1 | 95.2% | 4.8% |
 | LOGPRIV | 19 | 12 | 1 | 92.3% | 7.7% |
 | MAINT | 6 | 1 | 0 | 100.0% | 0.0% |
-| OBS | 89 | 3 | 3 | 50.0% | 50.0% |
+| OBS | 50 | 3 | 1 | 75.0% | 25.0% |
 | PERF | 37 | 11 | 0 | 100.0% | 0.0% |
 | PORTA | 21 | 3 | 0 | 100.0% | 0.0% |
 | RATE | 16 | 1 | 0 | 100.0% | 0.0% |
