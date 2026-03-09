@@ -1,25 +1,25 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-09T20:57:34.085Z · v3.26.0
+> Auto-generated on 2026-03-09T22:27:54.307Z · v3.27.1
 
 | Metric | Value |
 |--------|-------|
 | Overall Grade | 🟢 **A** |
 | Test Cases | 1032 |
-| Detection Rate | 99.9% (1031/1032) |
-| Precision (lenient) | 98.9% |
+| Detection Rate | 99.8% (1030/1032) |
+| Precision (lenient) | 98.8% |
 | Recall (lenient) | 90.3% |
 | F1 Score (lenient) | 94.4% |
-| Precision (strict) | 98.7% |
+| Precision (strict) | 98.6% |
 | Recall (strict) | 77.6% |
 | F1 Score (strict) | 86.9% |
 | True Positives | 1215 (strict: 1044) |
 | False Negatives | 130 (strict: 301) |
-| False Positives | 14 |
+| False Positives | 15 |
 
 ## False Positive Rate
 
-**Overall FP Rate: 1.1%**
+**Overall FP Rate: 1.2%**
 
 The false positive rate measures how often the tool flags code that is actually correct.
 Lower is better. Industry-standard SAST tools typically range from 20-60% FP rates.
@@ -30,7 +30,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 |------------|----------|-------|------|
 | easy | 363 | 364 | 99.7% |
 | medium | 463 | 463 | 100.0% |
-| hard | 205 | 205 | 100.0% |
+| hard | 204 | 205 | 99.5% |
 
 ## Results by Category
 
@@ -47,7 +47,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | caching | 11 | 11 | 100.0% | 84.6% | 91.7% | 0.0% |
 | ci-cd | 9 | 9 | 100.0% | 71.4% | 83.3% | 0.0% |
 | cicd | 6 | 6 | 100.0% | 100.0% | 100.0% | 0.0% |
-| clean | 191 | 191 | 50.0% | 100.0% | 66.7% | 50.0% |
+| clean | 190 | 191 | 48.3% | 100.0% | 65.1% | 51.7% |
 | cloud | 6 | 6 | 100.0% | 80.0% | 88.9% | 0.0% |
 | cloud-readiness | 8 | 8 | 100.0% | 92.9% | 96.3% | 0.0% |
 | code-quality | 4 | 4 | 100.0% | 90.0% | 94.7% | 0.0% |
@@ -96,21 +96,21 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Judge | Findings | TP | FP | Precision | FP Rate |
 |-------|----------|-----|-----|-----------|---------|
-| A11Y | 50 | 35 | 7 | 83.3% | 16.7% |
+| A11Y | 54 | 38 | 7 | 84.4% | 15.6% |
 | AGENT | 3 | 3 | 0 | 100.0% | 0.0% |
 | AICS | 107 | 61 | 5 | 92.4% | 7.6% |
 | API | 140 | 40 | 14 | 74.1% | 25.9% |
 | AUTH | 70 | 47 | 1 | 97.9% | 2.1% |
 | CACHE | 14 | 11 | 0 | 100.0% | 0.0% |
-| CFG | 11 | 4 | 1 | 80.0% | 20.0% |
+| CFG | 12 | 4 | 1 | 80.0% | 20.0% |
 | CICD | 22 | 4 | 0 | 100.0% | 0.0% |
-| CLOUD | 35 | 11 | 1 | 91.7% | 8.3% |
-| COMP | 82 | 34 | 4 | 89.5% | 10.5% |
+| CLOUD | 36 | 11 | 1 | 91.7% | 8.3% |
+| COMP | 85 | 34 | 5 | 87.2% | 12.8% |
 | COMPAT | 25 | 10 | 0 | 100.0% | 0.0% |
 | CONC | 74 | 28 | 7 | 80.0% | 20.0% |
-| COST | 71 | 30 | 6 | 83.3% | 16.7% |
-| CYBER | 399 | 288 | 20 | 93.5% | 6.5% |
-| DATA | 163 | 58 | 4 | 93.5% | 6.5% |
+| COST | 75 | 30 | 7 | 81.1% | 18.9% |
+| CYBER | 401 | 288 | 20 | 93.5% | 6.5% |
+| DATA | 164 | 58 | 4 | 93.5% | 6.5% |
 | DB | 72 | 35 | 2 | 94.6% | 5.4% |
 | DEPS | 24 | 17 | 4 | 81.0% | 19.0% |
 | DOC | 27 | 15 | 6 | 71.4% | 28.6% |
@@ -119,21 +119,21 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | FW | 20 | 6 | 1 | 85.7% | 14.3% |
 | HALLU | 2 | 2 | 0 | 100.0% | 0.0% |
 | I18N | 41 | 21 | 6 | 77.8% | 22.2% |
-| IAC | 72 | 59 | 6 | 90.8% | 9.2% |
-| LOGPRIV | 41 | 22 | 5 | 81.5% | 18.5% |
+| IAC | 104 | 81 | 15 | 84.4% | 15.6% |
+| LOGPRIV | 44 | 22 | 7 | 75.9% | 24.1% |
 | MAINT | 40 | 18 | 7 | 72.0% | 28.0% |
 | OBS | 95 | 23 | 5 | 82.1% | 17.9% |
 | PERF | 127 | 60 | 13 | 82.2% | 17.8% |
 | PORTA | 64 | 27 | 7 | 79.4% | 20.6% |
 | RATE | 41 | 14 | 1 | 93.3% | 6.7% |
-| REL | 98 | 38 | 5 | 88.4% | 11.6% |
-| SCALE | 145 | 45 | 13 | 77.6% | 22.4% |
+| REL | 99 | 38 | 5 | 88.4% | 11.6% |
+| SCALE | 149 | 45 | 14 | 76.3% | 23.7% |
 | SEC | 427 | 216 | 20 | 91.5% | 8.5% |
 | SOV | 37 | 20 | 2 | 90.9% | 9.1% |
-| STRUCT | 21 | 16 | 5 | 76.2% | 23.8% |
+| STRUCT | 23 | 16 | 7 | 69.6% | 30.4% |
 | SWDEV | 25 | 11 | 1 | 91.7% | 8.3% |
 | TEST | 59 | 29 | 11 | 72.5% | 27.5% |
-| UX | 60 | 22 | 8 | 73.3% | 26.7% |
+| UX | 62 | 22 | 9 | 71.0% | 29.0% |
 
 ## Clean Code (False Positive Tests)
 
@@ -151,7 +151,7 @@ Any finding on these cases is a false positive.
 | clean-java-spring | ✅ | none |
 | clean-csharp-aspnet | ✅ | none |
 | clean-ts-utility-lib | ✅ | none |
-| clean-terraform-hardened | ✅ | none |
+| clean-terraform-hardened | ❌ | IAC-001 |
 | clean-python-data-script | ✅ | none |
 | clean-go-cli-tool | ✅ | none |
 | clean-ts-react-component | ✅ | none |
@@ -334,12 +334,13 @@ Any finding on these cases is a false positive.
 | adv-clean-secure-upload-ts | ✅ | none |
 | adv-clean-structured-error-handler-ts | ✅ | none |
 
-**Clean code FP rate: 0/191 cases had false positives (0.0%)**
+**Clean code FP rate: 1/191 cases had false positives (0.5%)**
 
 ## Failed Cases
 
 | Case | Difficulty | Category | Missed Rules | False Positives |
 |------|------------|----------|--------------|-----------------|
+| clean-terraform-hardened | hard | clean | — | IAC-001 |
 | aics-deep-unsafe-type-assertions | easy | ai-code-safety | SWDEV-001 | — |
 
 ---
