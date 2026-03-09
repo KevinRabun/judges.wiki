@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-09T18:53:36.187Z · v3.25.1
+> Auto-generated on 2026-03-09T20:57:34.085Z · v3.26.0
 
 | Metric | Value |
 |--------|-------|
