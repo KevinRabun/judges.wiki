@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-09T22:27:54.307Z · v3.27.1
+> Auto-generated on 2026-03-10T00:15:52.124Z · v3.28.0
 
 | Metric | Value |
 |--------|-------|
@@ -132,7 +132,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | SOV | 37 | 20 | 2 | 90.9% | 9.1% |
 | STRUCT | 23 | 16 | 7 | 69.6% | 30.4% |
 | SWDEV | 25 | 11 | 1 | 91.7% | 8.3% |
-| TEST | 59 | 29 | 11 | 72.5% | 27.5% |
+| TEST | 60 | 29 | 12 | 70.7% | 29.3% |
 | UX | 62 | 22 | 9 | 71.0% | 29.0% |
 
 ## Clean Code (False Positive Tests)
