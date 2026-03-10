@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-10T19:54:15.606Z · v3.34.1
+> Auto-generated on 2026-03-10T20:47:13.527Z · v3.35.0
 
 | Metric | Value |
 |--------|-------|
@@ -116,7 +116,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | DOC | 13 | 7 | 2 | 77.8% | 22.2% |
 | ERR | 127 | 47 | 15 | 75.8% | 24.2% |
 | ETHICS | 10 | 9 | 0 | 100.0% | 0.0% |
-| FW | 20 | 6 | 1 | 85.7% | 14.3% |
+| FW | 21 | 6 | 1 | 85.7% | 14.3% |
 | HALLU | 3 | 2 | 0 | 100.0% | 0.0% |
 | I18N | 13 | 7 | 3 | 70.0% | 30.0% |
 | IAC | 104 | 81 | 15 | 84.4% | 15.6% |
