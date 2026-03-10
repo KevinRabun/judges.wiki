@@ -1,25 +1,25 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-10T13:39:56.057Z · v3.33.0
+> Auto-generated on 2026-03-10T19:54:15.606Z · v3.34.1
 
 | Metric | Value |
 |--------|-------|
 | Overall Grade | 🟢 **A** |
 | Test Cases | 1032 |
-| Detection Rate | 99.8% (1030/1032) |
-| Precision (lenient) | 98.8% |
-| Recall (lenient) | 90.3% |
-| F1 Score (lenient) | 94.4% |
-| Precision (strict) | 98.6% |
-| Recall (strict) | 77.6% |
-| F1 Score (strict) | 86.9% |
-| True Positives | 1215 (strict: 1044) |
-| False Negatives | 130 (strict: 301) |
-| False Positives | 15 |
+| Detection Rate | 97.6% (1007/1032) |
+| Precision (lenient) | 98.7% |
+| Recall (lenient) | 87.9% |
+| F1 Score (lenient) | 93.0% |
+| Precision (strict) | 98.4% |
+| Recall (strict) | 75.5% |
+| F1 Score (strict) | 85.4% |
+| True Positives | 1182 (strict: 1015) |
+| False Negatives | 163 (strict: 330) |
+| False Positives | 16 |
 
 ## False Positive Rate
 
-**Overall FP Rate: 1.2%**
+**Overall FP Rate: 1.3%**
 
 The false positive rate measures how often the tool flags code that is actually correct.
 Lower is better. Industry-standard SAST tools typically range from 20-60% FP rates.
@@ -28,9 +28,9 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 363 | 364 | 99.7% |
-| medium | 463 | 463 | 100.0% |
-| hard | 204 | 205 | 99.5% |
+| easy | 350 | 364 | 96.2% |
+| medium | 457 | 463 | 98.7% |
+| hard | 200 | 205 | 97.6% |
 
 ## Results by Category
 
@@ -42,37 +42,37 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ai-code-safety | 24 | 25 | 100.0% | 83.9% | 91.2% | 0.0% |
 | ai-security | 2 | 2 | 100.0% | 80.0% | 88.9% | 0.0% |
 | api-design | 9 | 9 | 100.0% | 100.0% | 100.0% | 0.0% |
-| auth | 42 | 42 | 100.0% | 88.6% | 94.0% | 0.0% |
+| auth | 40 | 42 | 100.0% | 87.3% | 93.2% | 0.0% |
 | backwards-compatibility | 8 | 8 | 100.0% | 100.0% | 100.0% | 0.0% |
 | caching | 11 | 11 | 100.0% | 84.6% | 91.7% | 0.0% |
 | ci-cd | 9 | 9 | 100.0% | 71.4% | 83.3% | 0.0% |
 | cicd | 6 | 6 | 100.0% | 100.0% | 100.0% | 0.0% |
-| clean | 190 | 191 | 48.3% | 100.0% | 65.1% | 51.7% |
+| clean | 188 | 191 | 44.8% | 92.9% | 60.5% | 55.2% |
 | cloud | 6 | 6 | 100.0% | 80.0% | 88.9% | 0.0% |
-| cloud-readiness | 8 | 8 | 100.0% | 92.9% | 96.3% | 0.0% |
+| cloud-readiness | 8 | 8 | 100.0% | 78.6% | 88.0% | 0.0% |
 | code-quality | 4 | 4 | 100.0% | 90.0% | 94.7% | 0.0% |
-| code-structure | 9 | 9 | 100.0% | 90.0% | 94.7% | 0.0% |
+| code-structure | 9 | 9 | 100.0% | 80.0% | 88.9% | 0.0% |
 | compatibility | 4 | 4 | 100.0% | 100.0% | 100.0% | 0.0% |
 | compliance | 16 | 16 | 100.0% | 100.0% | 100.0% | 0.0% |
-| concurrency | 25 | 25 | 100.0% | 96.8% | 98.4% | 0.0% |
-| configuration | 14 | 14 | 100.0% | 88.0% | 93.6% | 0.0% |
+| concurrency | 24 | 25 | 100.0% | 93.5% | 96.7% | 0.0% |
+| configuration | 13 | 14 | 100.0% | 84.0% | 91.3% | 0.0% |
 | cost-effectiveness | 11 | 11 | 100.0% | 75.0% | 85.7% | 0.0% |
 | data-security | 12 | 12 | 100.0% | 92.9% | 96.3% | 0.0% |
-| data-sovereignty | 8 | 8 | 100.0% | 70.6% | 82.8% | 0.0% |
+| data-sovereignty | 8 | 8 | 100.0% | 76.5% | 86.7% | 0.0% |
 | database | 16 | 16 | 100.0% | 90.6% | 95.1% | 0.0% |
 | dependencies | 1 | 1 | 100.0% | 100.0% | 100.0% | 0.0% |
 | dependency-health | 9 | 9 | 100.0% | 90.0% | 94.7% | 0.0% |
-| documentation | 17 | 17 | 100.0% | 100.0% | 100.0% | 0.0% |
+| documentation | 13 | 17 | 100.0% | 71.4% | 83.3% | 0.0% |
 | error-handling | 33 | 33 | 100.0% | 100.0% | 100.0% | 0.0% |
 | ethics | 8 | 8 | 100.0% | 100.0% | 100.0% | 0.0% |
 | ethics-bias | 8 | 8 | 100.0% | 100.0% | 100.0% | 0.0% |
-| framework-safety | 11 | 11 | 100.0% | 92.0% | 95.8% | 0.0% |
+| framework-safety | 10 | 11 | 100.0% | 84.0% | 91.3% | 0.0% |
 | framework-security | 2 | 2 | 100.0% | 88.9% | 94.1% | 0.0% |
-| hallucination | 32 | 32 | 100.0% | 100.0% | 100.0% | 0.0% |
-| hallucination-detection | 20 | 20 | 100.0% | 100.0% | 100.0% | 0.0% |
-| iac-security | 35 | 35 | 100.0% | 68.8% | 81.5% | 0.0% |
-| injection | 68 | 68 | 100.0% | 94.0% | 96.9% | 0.0% |
-| internationalization | 13 | 13 | 100.0% | 90.0% | 94.7% | 0.0% |
+| hallucination | 32 | 32 | 100.0% | 91.4% | 95.5% | 0.0% |
+| hallucination-detection | 20 | 20 | 100.0% | 92.3% | 96.0% | 0.0% |
+| iac-security | 35 | 35 | 100.0% | 70.8% | 82.9% | 0.0% |
+| injection | 66 | 68 | 100.0% | 90.2% | 94.9% | 0.0% |
+| internationalization | 8 | 13 | 100.0% | 40.0% | 57.1% | 0.0% |
 | logging-privacy | 11 | 11 | 100.0% | 84.6% | 91.7% | 0.0% |
 | maintainability | 13 | 13 | 100.0% | 96.9% | 98.4% | 0.0% |
 | observability | 11 | 11 | 100.0% | 86.4% | 92.7% | 0.0% |
@@ -80,8 +80,8 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | portability | 12 | 12 | 100.0% | 90.9% | 95.2% | 0.0% |
 | rate-limiting | 12 | 12 | 100.0% | 92.3% | 96.0% | 0.0% |
 | reliability | 15 | 15 | 100.0% | 89.5% | 94.4% | 0.0% |
-| scalability | 14 | 14 | 100.0% | 92.7% | 96.2% | 0.0% |
-| security | 125 | 125 | 100.0% | 87.1% | 93.1% | 0.0% |
+| scalability | 14 | 14 | 100.0% | 90.2% | 94.9% | 0.0% |
+| security | 124 | 125 | 100.0% | 85.7% | 92.3% | 0.0% |
 | software-development | 7 | 7 | 100.0% | 100.0% | 100.0% | 0.0% |
 | software-practices | 9 | 9 | 100.0% | 76.9% | 87.0% | 0.0% |
 | sovereignty | 4 | 4 | 100.0% | 100.0% | 100.0% | 0.0% |
@@ -89,7 +89,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | supply-chain | 2 | 2 | 100.0% | 100.0% | 100.0% | 0.0% |
 | testing | 18 | 18 | 100.0% | 100.0% | 100.0% | 0.0% |
 | user-experience | 2 | 2 | 100.0% | 50.0% | 66.7% | 0.0% |
-| ux | 12 | 12 | 100.0% | 100.0% | 100.0% | 0.0% |
+| ux | 8 | 12 | 100.0% | 71.4% | 83.3% | 0.0% |
 | xss | 11 | 11 | 100.0% | 94.4% | 97.1% | 0.0% |
 
 ## Results by Judge
@@ -98,43 +98,43 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 |-------|----------|-----|-----|-----------|---------|
 | A11Y | 54 | 38 | 7 | 84.4% | 15.6% |
 | AGENT | 3 | 3 | 0 | 100.0% | 0.0% |
-| AICS | 107 | 61 | 5 | 92.4% | 7.6% |
-| API | 202 | 45 | 16 | 73.8% | 26.2% |
-| AUTH | 70 | 47 | 1 | 97.9% | 2.1% |
-| CACHE | 14 | 11 | 0 | 100.0% | 0.0% |
-| CFG | 12 | 4 | 1 | 80.0% | 20.0% |
+| AICS | 181 | 63 | 9 | 87.5% | 12.5% |
+| API | 204 | 45 | 16 | 73.8% | 26.2% |
+| AUTH | 66 | 46 | 1 | 97.9% | 2.1% |
+| CACHE | 20 | 11 | 2 | 84.6% | 15.4% |
+| CFG | 9 | 2 | 0 | 100.0% | 0.0% |
 | CICD | 22 | 4 | 0 | 100.0% | 0.0% |
-| CLOUD | 36 | 11 | 1 | 91.7% | 8.3% |
-| COMP | 85 | 34 | 5 | 87.2% | 12.8% |
-| COMPAT | 25 | 10 | 0 | 100.0% | 0.0% |
+| CLOUD | 43 | 11 | 1 | 91.7% | 8.3% |
+| COMP | 90 | 35 | 6 | 85.4% | 14.6% |
+| COMPAT | 26 | 10 | 0 | 100.0% | 0.0% |
 | CONC | 74 | 28 | 7 | 80.0% | 20.0% |
-| COST | 75 | 30 | 7 | 81.1% | 18.9% |
-| CYBER | 401 | 288 | 20 | 93.5% | 6.5% |
-| DATA | 164 | 58 | 4 | 93.5% | 6.5% |
-| DB | 72 | 35 | 2 | 94.6% | 5.4% |
+| COST | 75 | 29 | 7 | 80.6% | 19.4% |
+| CYBER | 406 | 288 | 21 | 93.2% | 6.8% |
+| DATA | 186 | 64 | 5 | 92.8% | 7.2% |
+| DB | 78 | 35 | 3 | 92.1% | 7.9% |
 | DEPS | 24 | 17 | 4 | 81.0% | 19.0% |
-| DOC | 27 | 15 | 6 | 71.4% | 28.6% |
+| DOC | 13 | 7 | 2 | 77.8% | 22.2% |
 | ERR | 127 | 47 | 15 | 75.8% | 24.2% |
 | ETHICS | 10 | 9 | 0 | 100.0% | 0.0% |
 | FW | 20 | 6 | 1 | 85.7% | 14.3% |
 | HALLU | 3 | 2 | 0 | 100.0% | 0.0% |
-| I18N | 41 | 21 | 6 | 77.8% | 22.2% |
+| I18N | 13 | 7 | 3 | 70.0% | 30.0% |
 | IAC | 104 | 81 | 15 | 84.4% | 15.6% |
 | INTENT | 26 | 0 | 0 | 100.0% | 0.0% |
-| LOGPRIV | 44 | 22 | 7 | 75.9% | 24.1% |
+| LOGPRIV | 43 | 21 | 7 | 75.0% | 25.0% |
 | MAINT | 40 | 18 | 7 | 72.0% | 28.0% |
-| OBS | 95 | 23 | 5 | 82.1% | 17.9% |
-| PERF | 127 | 60 | 13 | 82.2% | 17.8% |
-| PORTA | 64 | 27 | 7 | 79.4% | 20.6% |
+| OBS | 96 | 23 | 5 | 82.1% | 17.9% |
+| PERF | 126 | 59 | 13 | 81.9% | 18.1% |
+| PORTA | 66 | 27 | 7 | 79.4% | 20.6% |
 | RATE | 41 | 14 | 1 | 93.3% | 6.7% |
-| REL | 99 | 38 | 5 | 88.4% | 11.6% |
-| SCALE | 149 | 45 | 14 | 76.3% | 23.7% |
-| SEC | 427 | 216 | 20 | 91.5% | 8.5% |
-| SOV | 37 | 20 | 2 | 90.9% | 9.1% |
+| REL | 100 | 38 | 5 | 88.4% | 11.6% |
+| SCALE | 150 | 45 | 14 | 76.3% | 23.7% |
+| SEC | 426 | 216 | 20 | 91.5% | 8.5% |
+| SOV | 69 | 25 | 5 | 83.3% | 16.7% |
 | STRUCT | 18 | 14 | 4 | 77.8% | 22.2% |
 | SWDEV | 25 | 11 | 1 | 91.7% | 8.3% |
 | TEST | 60 | 29 | 12 | 70.7% | 29.3% |
-| UX | 62 | 22 | 9 | 71.0% | 29.0% |
+| UX | 52 | 18 | 4 | 81.8% | 18.2% |
 
 ## Clean Code (False Positive Tests)
 
@@ -316,12 +316,12 @@ Any finding on these cases is a false positive.
 | clean-terraform-well-structured-hcl | ✅ | IAC-001 |
 | clean-docker-multi-stage-dockerfile | ✅ | IAC-001 |
 | clean-github-actions-secure-yaml | ✅ | none |
-| clean-data-sovereignty-compliant-ts | ✅ | none |
+| clean-data-sovereignty-compliant-ts | ❌ | SOV-001, SOV-002 |
 | clean-agent-guardrails-ts | ✅ | none |
 | clean-well-tested-utility-ts | ✅ | none |
 | clean-robust-error-handling-ts | ✅ | none |
 | clean-accessible-form-tsx | ✅ | none |
-| clean-i18n-proper-formatting-ts | ✅ | I18N-001 |
+| clean-i18n-proper-formatting-ts | ❌ | none |
 | supply-lockfile-integrity-check-ts | ✅ | none |
 | clean-concurrent-worker-pool-ts | ✅ | none |
 | clean-secure-api-middleware-ts | ✅ | ERR-001 |
@@ -335,14 +335,37 @@ Any finding on these cases is a false positive.
 | adv-clean-secure-upload-ts | ✅ | none |
 | adv-clean-structured-error-handler-ts | ✅ | none |
 
-**Clean code FP rate: 1/191 cases had false positives (0.5%)**
+**Clean code FP rate: 3/191 cases had false positives (1.6%)**
 
 ## Failed Cases
 
 | Case | Difficulty | Category | Missed Rules | False Positives |
 |------|------------|----------|--------------|-----------------|
+| config-scattered-env | easy | configuration | CFG-001 | — |
+| doc-no-docs | easy | documentation | DOC-001 | — |
+| i18n-hardcoded-strings | easy | internationalization | I18N-001 | — |
+| ux-poor-error-messages | easy | ux | UX-001 | — |
 | clean-terraform-hardened | hard | clean | — | IAC-001 |
+| kotlin-sql-injection | easy | injection | CYBER-001, CYBER-002 | — |
+| csharp-sql-injection | easy | injection | CYBER-001, CYBER-002 | — |
+| ts-undocumented-api | easy | documentation | DOC-001 | — |
+| ts-poor-error-messages | easy | ux | UX-001 | — |
+| sec-deep-session-no-regeneration | hard | auth | AUTH-001 | — |
+| sec-deep-csrf-no-protection | medium | auth | AUTH-001 | — |
+| doc-deep-undocumented-public-api | medium | documentation | DOC-001 | — |
+| ux-tp-generic-error-messages | easy | ux | UX-001 | — |
+| lang-bash-injection-vulnerables | easy | security | I18N-001 | — |
+| i18n-deep-date-format-hardcoded | medium | internationalization | I18N-001 | — |
+| ux-deep-inconsistent-error-messages | medium | ux | UX-001 | — |
+| i18n-deep-locale-dependent-sorting | hard | internationalization | DOC-001 | — |
+| fw-deep-react-dangeroushtml | easy | framework-safety | CYBER-001 | — |
 | aics-deep-unsafe-type-assertions | easy | ai-code-safety | SWDEV-001 | — |
+| doc-undocumented-public-api-ts | medium | documentation | DOC-001 | — |
+| conc-shared-map-no-mutex-go | easy | concurrency | DOC-001 | — |
+| i18n-hardcoded-currency-ts | easy | internationalization | I18N-001 | — |
+| clean-data-sovereignty-compliant-ts | hard | clean | — | SOV-001, SOV-002 |
+| i18n-rtl-layout-ignore-tsx | medium | internationalization | I18N-001, A11Y-001 | — |
+| clean-i18n-proper-formatting-ts | hard | clean | I18N-001 | — |
 
 ---
 
