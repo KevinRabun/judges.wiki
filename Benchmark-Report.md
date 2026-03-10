@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-10T00:15:52.124Z · v3.28.0
+> Auto-generated on 2026-03-10T01:18:10.690Z · v3.29.1
 
 | Metric | Value |
 |--------|-------|
@@ -99,12 +99,13 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | A11Y | 54 | 38 | 7 | 84.4% | 15.6% |
 | AGENT | 3 | 3 | 0 | 100.0% | 0.0% |
 | AICS | 107 | 61 | 5 | 92.4% | 7.6% |
-| API | 140 | 40 | 14 | 74.1% | 25.9% |
+| API | 418 | 71 | 45 | 61.2% | 38.8% |
 | AUTH | 70 | 47 | 1 | 97.9% | 2.1% |
 | CACHE | 14 | 11 | 0 | 100.0% | 0.0% |
 | CFG | 12 | 4 | 1 | 80.0% | 20.0% |
 | CICD | 22 | 4 | 0 | 100.0% | 0.0% |
 | CLOUD | 36 | 11 | 1 | 91.7% | 8.3% |
+| COH | 109 | 0 | 47 | 0.0% | 100.0% |
 | COMP | 85 | 34 | 5 | 87.2% | 12.8% |
 | COMPAT | 25 | 10 | 0 | 100.0% | 0.0% |
 | CONC | 74 | 28 | 7 | 80.0% | 20.0% |
@@ -120,6 +121,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | HALLU | 2 | 2 | 0 | 100.0% | 0.0% |
 | I18N | 41 | 21 | 6 | 77.8% | 22.2% |
 | IAC | 104 | 81 | 15 | 84.4% | 15.6% |
+| INTENT | 39 | 0 | 5 | 0.0% | 100.0% |
 | LOGPRIV | 44 | 22 | 7 | 75.9% | 24.1% |
 | MAINT | 40 | 18 | 7 | 72.0% | 28.0% |
 | OBS | 95 | 23 | 5 | 82.1% | 17.9% |
