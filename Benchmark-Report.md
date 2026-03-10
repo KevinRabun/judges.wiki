@@ -1,20 +1,20 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-10T20:47:13.527Z · v3.35.0
+> Auto-generated on 2026-03-10T21:44:27.657Z · v3.36.0
 
 | Metric | Value |
 |--------|-------|
 | Overall Grade | 🟢 **A** |
-| Test Cases | 1032 |
-| Detection Rate | 97.6% (1007/1032) |
+| Test Cases | 1048 |
+| Detection Rate | 97.0% (1017/1048) |
 | Precision (lenient) | 98.7% |
-| Recall (lenient) | 87.9% |
-| F1 Score (lenient) | 93.0% |
+| Recall (lenient) | 87.4% |
+| F1 Score (lenient) | 92.7% |
 | Precision (strict) | 98.4% |
-| Recall (strict) | 75.5% |
-| F1 Score (strict) | 85.4% |
-| True Positives | 1182 (strict: 1015) |
-| False Negatives | 163 (strict: 330) |
+| Recall (strict) | 74.7% |
+| F1 Score (strict) | 84.9% |
+| True Positives | 1189 (strict: 1016) |
+| False Negatives | 171 (strict: 344) |
 | False Positives | 16 |
 
 ## False Positive Rate
@@ -28,9 +28,9 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 350 | 364 | 96.2% |
-| medium | 457 | 463 | 98.7% |
-| hard | 200 | 205 | 97.6% |
+| easy | 355 | 372 | 95.4% |
+| medium | 461 | 469 | 98.3% |
+| hard | 201 | 207 | 97.1% |
 
 ## Results by Category
 
@@ -40,7 +40,11 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | agent-instructions | 8 | 8 | 100.0% | 80.0% | 88.9% | 0.0% |
 | agent-security | 13 | 13 | 100.0% | 100.0% | 100.0% | 0.0% |
 | ai-code-safety | 24 | 25 | 100.0% | 83.9% | 91.2% | 0.0% |
+| ai-dependency-confusion | 0 | 1 | 100.0% | 0.0% | 0.0% | 0.0% |
+| ai-logic-error | 5 | 10 | 100.0% | 41.7% | 58.8% | 0.0% |
+| ai-negative | 3 | 3 | 100.0% | 100.0% | 100.0% | 0.0% |
 | ai-security | 2 | 2 | 100.0% | 80.0% | 88.9% | 0.0% |
+| ai-test-quality | 2 | 2 | 100.0% | 100.0% | 100.0% | 0.0% |
 | api-design | 9 | 9 | 100.0% | 100.0% | 100.0% | 0.0% |
 | auth | 40 | 42 | 100.0% | 87.3% | 93.2% | 0.0% |
 | backwards-compatibility | 8 | 8 | 100.0% | 100.0% | 100.0% | 0.0% |
@@ -98,33 +102,34 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 |-------|----------|-----|-----|-----------|---------|
 | A11Y | 54 | 38 | 7 | 84.4% | 15.6% |
 | AGENT | 3 | 3 | 0 | 100.0% | 0.0% |
-| AICS | 181 | 63 | 9 | 87.5% | 12.5% |
+| AICS | 182 | 63 | 9 | 87.5% | 12.5% |
 | API | 204 | 45 | 16 | 73.8% | 26.2% |
 | AUTH | 66 | 46 | 1 | 97.9% | 2.1% |
 | CACHE | 20 | 11 | 2 | 84.6% | 15.4% |
 | CFG | 9 | 2 | 0 | 100.0% | 0.0% |
 | CICD | 22 | 4 | 0 | 100.0% | 0.0% |
 | CLOUD | 43 | 11 | 1 | 91.7% | 8.3% |
-| COMP | 90 | 35 | 6 | 85.4% | 14.6% |
+| COMP | 91 | 35 | 6 | 85.4% | 14.6% |
 | COMPAT | 26 | 10 | 0 | 100.0% | 0.0% |
 | CONC | 74 | 28 | 7 | 80.0% | 20.0% |
 | COST | 75 | 29 | 7 | 80.6% | 19.4% |
-| CYBER | 406 | 288 | 21 | 93.2% | 6.8% |
+| CYBER | 408 | 288 | 22 | 92.9% | 7.1% |
 | DATA | 186 | 64 | 5 | 92.8% | 7.2% |
 | DB | 78 | 35 | 3 | 92.1% | 7.9% |
 | DEPS | 24 | 17 | 4 | 81.0% | 19.0% |
 | DOC | 13 | 7 | 2 | 77.8% | 22.2% |
-| ERR | 127 | 47 | 15 | 75.8% | 24.2% |
-| ETHICS | 10 | 9 | 0 | 100.0% | 0.0% |
+| ERR | 131 | 47 | 16 | 74.6% | 25.4% |
+| ETHICS | 12 | 9 | 1 | 90.0% | 10.0% |
 | FW | 21 | 6 | 1 | 85.7% | 14.3% |
 | HALLU | 3 | 2 | 0 | 100.0% | 0.0% |
 | I18N | 13 | 7 | 3 | 70.0% | 30.0% |
 | IAC | 104 | 81 | 15 | 84.4% | 15.6% |
-| INTENT | 26 | 0 | 0 | 100.0% | 0.0% |
+| INTENT | 28 | 0 | 0 | 100.0% | 0.0% |
+| LOGIC | 184 | 5 | 73 | 6.4% | 93.6% |
 | LOGPRIV | 43 | 21 | 7 | 75.0% | 25.0% |
-| MAINT | 40 | 18 | 7 | 72.0% | 28.0% |
+| MAINT | 43 | 18 | 8 | 69.2% | 30.8% |
 | OBS | 96 | 23 | 5 | 82.1% | 17.9% |
-| PERF | 126 | 59 | 13 | 81.9% | 18.1% |
+| PERF | 127 | 59 | 13 | 81.9% | 18.1% |
 | PORTA | 66 | 27 | 7 | 79.4% | 20.6% |
 | RATE | 41 | 14 | 1 | 93.3% | 6.7% |
 | REL | 100 | 38 | 5 | 88.4% | 11.6% |
@@ -133,7 +138,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | SOV | 69 | 25 | 5 | 83.3% | 16.7% |
 | STRUCT | 18 | 14 | 4 | 77.8% | 22.2% |
 | SWDEV | 25 | 11 | 1 | 91.7% | 8.3% |
-| TEST | 60 | 29 | 12 | 70.7% | 29.3% |
+| TEST | 69 | 37 | 13 | 74.0% | 26.0% |
 | UX | 52 | 18 | 4 | 81.8% | 18.2% |
 
 ## Clean Code (False Positive Tests)
@@ -366,6 +371,12 @@ Any finding on these cases is a false positive.
 | clean-data-sovereignty-compliant-ts | hard | clean | — | SOV-001, SOV-002 |
 | i18n-rtl-layout-ignore-tsx | medium | internationalization | I18N-001, A11Y-001 | — |
 | clean-i18n-proper-formatting-ts | hard | clean | I18N-001 | — |
+| ai-logic-inverted-admin-check | medium | ai-logic-error | LOGIC-001, AUTH-001 | — |
+| ai-logic-dead-code-after-return | easy | ai-logic-error | LOGIC-003 | — |
+| ai-logic-dead-code-after-throw | easy | ai-logic-error | LOGIC-003 | — |
+| ai-logic-name-mismatch-delete | medium | ai-logic-error | LOGIC-004 | — |
+| ai-logic-empty-catch | easy | ai-logic-error | LOGIC-006 | — |
+| ai-hallu-dependency-confusion | hard | ai-dependency-confusion | HALLU-001 | — |
 
 ---
 
