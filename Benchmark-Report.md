@@ -1,20 +1,60 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-11T13:32:36.406Z · v3.38.0
+> Auto-generated on 2026-03-14T14:32:24.216Z · v3.40.0
+
+## How to Read This Report
+
+The Judges Panel uses a **dual-layer architecture** for code analysis:
+
+### Layer 1 — Deterministic Analysis (Pattern Matching)
+The first layer uses deterministic evaluators — regex patterns, AST analysis, and heuristic
+rules — to identify code issues instantly, offline, and with zero LLM costs. Each of the 45
+judges has a built-in `analyze()` function that scans code for known patterns. This layer is:
+- **Fast** — millisecond response times
+- **Reproducible** — same input always produces the same output
+- **Free** — no API calls or external dependencies
+
+Layer 1 is benchmarked on every commit via automated CI.
+
+### Layer 2 — LLM Deep Review (AI-Powered Prompts)
+The second layer uses expert persona prompts served via MCP (Model Context Protocol) to
+LLM-based clients like GitHub Copilot and Claude Desktop. When invoked, the calling LLM
+applies the judge's evaluation criteria to perform a deeper, context-aware analysis that can
+catch issues pattern matching cannot — such as logical flaws, architectural concerns, and
+nuanced security vulnerabilities.
+
+Layer 2 is benchmarked periodically by sending test cases to an LLM API and scoring the
+results against expected findings. Because LLM outputs are probabilistic, L2 scores may
+vary across runs and models.
+
+### Metrics Explained
+| Metric | Description |
+|--------|-------------|
+| **Precision** | Of all findings reported, what percentage are real issues? Higher = fewer false alarms. |
+| **Recall** | Of all known issues, what percentage are detected? Higher = fewer missed issues. |
+| **F1 Score** | Harmonic mean of precision and recall — the single best indicator of overall accuracy. |
+| **Detection Rate** | Percentage of test cases where at least one expected issue was found. |
+| **FP Rate** | False Positive Rate — percentage of findings that are not real issues. |
+| **Lenient matching** | A finding matches if its rule prefix matches (e.g., CYBER-005 matches expected CYBER-001). |
+| **Strict matching** | A finding matches only with the exact rule ID. |
+
+---
+
+## Layer 1 — Deterministic Analysis
 
 | Metric | Value |
 |--------|-------|
 | Overall Grade | 🟢 **A** |
 | Test Cases | 1048 |
-| Detection Rate | 100.0% (1048/1048) |
+| Detection Rate | 99.6% (1044/1048) |
 | Precision (lenient) | 100.0% |
-| Recall (lenient) | 88.6% |
-| F1 Score (lenient) | 94.0% |
+| Recall (lenient) | 88.3% |
+| F1 Score (lenient) | 93.8% |
 | Precision (strict) | 100.0% |
-| Recall (strict) | 75.8% |
-| F1 Score (strict) | 86.2% |
-| True Positives | 1215 (strict: 1039) |
-| False Negatives | 156 (strict: 332) |
+| Recall (strict) | 75.5% |
+| F1 Score (strict) | 86.0% |
+| True Positives | 1211 (strict: 1035) |
+| False Negatives | 160 (strict: 336) |
 | False Positives | 0 |
 
 ## False Positive Rate
@@ -28,9 +68,9 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 372 | 372 | 100.0% |
-| medium | 469 | 469 | 100.0% |
-| hard | 207 | 207 | 100.0% |
+| easy | 370 | 372 | 99.5% |
+| medium | 468 | 469 | 99.8% |
+| hard | 206 | 207 | 99.5% |
 
 ## Results by Category
 
@@ -76,7 +116,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | hallucination-detection | 20 | 20 | 100.0% | 92.3% | 96.0% | 0.0% |
 | iac-security | 35 | 35 | 100.0% | 70.8% | 82.9% | 0.0% |
 | injection | 68 | 68 | 100.0% | 91.8% | 95.7% | 0.0% |
-| internationalization | 13 | 13 | 100.0% | 90.0% | 94.7% | 0.0% |
+| internationalization | 9 | 13 | 100.0% | 50.0% | 66.7% | 0.0% |
 | logging-privacy | 11 | 11 | 100.0% | 84.6% | 91.7% | 0.0% |
 | maintainability | 13 | 13 | 100.0% | 97.0% | 98.5% | 0.0% |
 | observability | 11 | 11 | 100.0% | 86.4% | 92.7% | 0.0% |
@@ -122,9 +162,9 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ETHICS | 12 | 9 | 1 | 90.0% | 10.0% |
 | FW | 25 | 6 | 1 | 85.7% | 14.3% |
 | HALLU | 9 | 7 | 0 | 100.0% | 0.0% |
-| I18N | 31 | 18 | 4 | 81.8% | 18.2% |
+| I18N | 17 | 8 | 4 | 66.7% | 33.3% |
 | IAC | 87 | 69 | 10 | 87.3% | 12.7% |
-| INTENT | 28 | 0 | 0 | 100.0% | 0.0% |
+| INTENT | 55 | 0 | 8 | 0.0% | 100.0% |
 | LOGIC | 22 | 10 | 3 | 76.9% | 23.1% |
 | LOGPRIV | 43 | 21 | 7 | 75.0% | 25.0% |
 | MAINT | 15 | 11 | 2 | 84.6% | 15.4% |
@@ -341,6 +381,15 @@ Any finding on these cases is a false positive.
 | adv-clean-structured-error-handler-ts | ✅ | none |
 
 **Clean code FP rate: 0/191 cases had false positives (0.0%)**
+
+## Failed Cases
+
+| Case | Difficulty | Category | Missed Rules | False Positives |
+|------|------------|----------|--------------|-----------------|
+| i18n-hardcoded-strings | easy | internationalization | I18N-001 | — |
+| i18n-deep-date-format-hardcoded | medium | internationalization | I18N-001 | — |
+| i18n-deep-locale-dependent-sorting | hard | internationalization | I18N-001 | — |
+| i18n-hardcoded-currency-ts | easy | internationalization | I18N-001 | — |
 
 ---
 
