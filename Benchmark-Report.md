@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-15T01:08:30.158Z · v3.95.0
+> Auto-generated on 2026-03-15T01:16:38.058Z · v3.96.0
 
 ## How to Read This Report
 
