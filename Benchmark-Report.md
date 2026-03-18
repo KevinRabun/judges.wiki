@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-18T21:08:02.532Z · v3.117.2
+> Auto-generated on 2026-03-18T21:30:13.104Z · v3.117.3
 
 ## How to Read This Report
 
@@ -46,20 +46,20 @@ vary across runs and models.
 |--------|-------|
 | Overall Grade | 🟡 **B** |
 | Test Cases | 1048 |
-| Detection Rate | 88.1% (923/1048) |
-| Precision (lenient) | 100.0% |
-| Recall (lenient) | 81.2% |
+| Detection Rate | 87.9% (921/1048) |
+| Precision (lenient) | 99.8% |
+| Recall (lenient) | 81.3% |
 | F1 Score (lenient) | 89.6% |
-| Precision (strict) | 100.0% |
+| Precision (strict) | 99.8% |
 | Recall (strict) | 69.3% |
-| F1 Score (strict) | 81.9% |
-| True Positives | 1213 (strict: 1036) |
-| False Negatives | 281 (strict: 458) |
-| False Positives | 0 |
+| F1 Score (strict) | 81.8% |
+| True Positives | 1215 (strict: 1036) |
+| False Negatives | 279 (strict: 458) |
+| False Positives | 2 |
 
 ## False Positive Rate
 
-**Overall FP Rate: 0.0%**
+**Overall FP Rate: 0.2%**
 
 The false positive rate measures how often the tool flags code that is actually correct.
 Lower is better. Industry-standard SAST tools typically range from 20-60% FP rates.
@@ -68,8 +68,8 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 333 | 372 | 89.5% |
-| medium | 413 | 469 | 88.1% |
+| easy | 332 | 372 | 89.2% |
+| medium | 412 | 469 | 87.8% |
 | hard | 177 | 207 | 85.5% |
 
 ## Results by Category
@@ -91,7 +91,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | caching | 10 | 11 | 100.0% | 81.5% | 89.8% | 0.0% |
 | ci-cd | 4 | 9 | 100.0% | 41.7% | 58.8% | 0.0% |
 | cicd | 5 | 6 | 100.0% | 87.5% | 93.3% | 0.0% |
-| clean | 191 | 191 | 100.0% | 100.0% | 100.0% | 0.0% |
+| clean | 189 | 191 | 85.7% | 100.0% | 92.3% | 14.3% |
 | cloud | 3 | 6 | 100.0% | 50.0% | 66.7% | 0.0% |
 | cloud-readiness | 7 | 8 | 100.0% | 73.3% | 84.6% | 0.0% |
 | code-quality | 4 | 4 | 100.0% | 90.0% | 94.7% | 0.0% |
@@ -106,7 +106,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | database | 15 | 16 | 100.0% | 87.9% | 93.5% | 0.0% |
 | dependencies | 1 | 1 | 100.0% | 100.0% | 100.0% | 0.0% |
 | dependency-health | 8 | 9 | 100.0% | 81.8% | 90.0% | 0.0% |
-| documentation | 11 | 17 | 100.0% | 63.6% | 77.8% | 0.0% |
+| documentation | 11 | 17 | 100.0% | 72.7% | 84.2% | 0.0% |
 | error-handling | 29 | 33 | 100.0% | 89.7% | 94.6% | 0.0% |
 | ethics | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
 | ethics-bias | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
@@ -157,7 +157,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | DATA | 187 | 64 | 4 | 94.1% | 5.9% |
 | DB | 83 | 35 | 2 | 94.6% | 5.4% |
 | DEPS | 24 | 17 | 4 | 81.0% | 19.0% |
-| DOC | 18 | 9 | 2 | 81.8% | 18.2% |
+| DOC | 132 | 18 | 29 | 38.3% | 61.7% |
 | ERR | 131 | 50 | 16 | 75.8% | 24.2% |
 | ETHICS | 12 | 9 | 1 | 90.0% | 10.0% |
 | FW | 25 | 6 | 1 | 85.7% | 14.3% |
@@ -348,7 +348,7 @@ Any finding on these cases is a false positive.
 | clean-aics-proper-model-serving | ✅ | none |
 | clean-aics-proper-vector-store | ✅ | none |
 | clean-hallu-proper-react | ✅ | none |
-| clean-well-documented-library-ts | ✅ | none |
+| clean-well-documented-library-ts | ❌ | DOC-900 |
 | clean-proper-api-design-ts | ✅ | none |
 | clean-structured-logging-py | ✅ | none |
 | clean-proper-error-handling-go | ✅ | none |
@@ -363,7 +363,7 @@ Any finding on these cases is a false positive.
 | clean-github-actions-secure-yaml | ✅ | none |
 | clean-data-sovereignty-compliant-ts | ✅ | none |
 | clean-agent-guardrails-ts | ✅ | none |
-| clean-well-tested-utility-ts | ✅ | none |
+| clean-well-tested-utility-ts | ❌ | DOC-900 |
 | clean-robust-error-handling-ts | ✅ | none |
 | clean-accessible-form-tsx | ✅ | none |
 | clean-i18n-proper-formatting-ts | ✅ | none |
@@ -380,7 +380,7 @@ Any finding on these cases is a false positive.
 | adv-clean-secure-upload-ts | ✅ | none |
 | adv-clean-structured-error-handler-ts | ✅ | none |
 
-**Clean code FP rate: 0/191 cases had false positives (0.0%)**
+**Clean code FP rate: 2/191 cases had false positives (1.0%)**
 
 ## Failed Cases
 
@@ -487,6 +487,7 @@ Any finding on these cases is a false positive.
 | cache-repeated-db-queries-ts | easy | caching | CACHE-001 | — |
 | cfg-scattered-env-no-validation-ts | easy | configuration | CFG-001 | — |
 | cost-oversized-lambda-py | easy | cost-effectiveness | COST-001 | — |
+| clean-well-documented-library-ts | easy | clean | — | DOC-900 |
 | hallu-python-typing-protocol | medium | hallucination-detection | HALLU-001 | — |
 | hallu-fetch-abort-method | easy | hallucination-detection | HALLU-001 | — |
 | struct-circular-dependency-ts | medium | code-structure | STRUCT-001 | — |
@@ -505,6 +506,7 @@ Any finding on these cases is a false positive.
 | hallu-java-stream-filterMap | medium | hallucination-detection | HALLU-001 | — |
 | i18n-string-length-validation-ts | hard | internationalization | I18N-001 | — |
 | comp-no-license-header-ts | easy | compliance | COMP-001 | — |
+| clean-well-tested-utility-ts | medium | clean | — | DOC-900 |
 | doc-jsdoc-param-mismatch-ts | easy | documentation | DOC-001 | — |
 | db-concurrent-counter-no-lock-py | medium | database | DB-001 | — |
 | hallu-go-generics-constraint-go | hard | hallucination-detection | HALLU-001 | — |
