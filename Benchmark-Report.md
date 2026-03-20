@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-20T14:50:09.075Z · v3.119.0
+> Auto-generated on 2026-03-20T15:36:52.629Z · v3.121.0
 
 ## How to Read This Report
 
@@ -46,15 +46,15 @@ vary across runs and models.
 |--------|-------|
 | Overall Grade | 🟢 **A** |
 | Test Cases | 1048 |
-| Detection Rate | 88.7% (930/1048) |
+| Detection Rate | 90.6% (950/1048) |
 | Precision (lenient) | 99.8% |
-| Recall (lenient) | 81.9% |
-| F1 Score (lenient) | 90.0% |
+| Recall (lenient) | 83.3% |
+| F1 Score (lenient) | 90.8% |
 | Precision (strict) | 99.8% |
-| Recall (strict) | 69.9% |
-| F1 Score (strict) | 82.3% |
-| True Positives | 1224 (strict: 1045) |
-| False Negatives | 270 (strict: 449) |
+| Recall (strict) | 71.0% |
+| F1 Score (strict) | 83.0% |
+| True Positives | 1245 (strict: 1061) |
+| False Negatives | 249 (strict: 433) |
 | False Positives | 2 |
 
 ## False Positive Rate
@@ -68,9 +68,9 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 333 | 372 | 89.5% |
-| medium | 418 | 469 | 89.1% |
-| hard | 179 | 207 | 86.5% |
+| easy | 339 | 372 | 91.1% |
+| medium | 426 | 469 | 90.8% |
+| hard | 185 | 207 | 89.4% |
 
 ## Results by Category
 
@@ -112,10 +112,10 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ethics-bias | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
 | framework-safety | 11 | 11 | 100.0% | 88.0% | 93.6% | 0.0% |
 | framework-security | 2 | 2 | 100.0% | 88.9% | 94.1% | 0.0% |
-| hallucination | 21 | 32 | 100.0% | 72.5% | 84.1% | 0.0% |
-| hallucination-detection | 11 | 20 | 100.0% | 61.5% | 76.2% | 0.0% |
+| hallucination | 27 | 32 | 100.0% | 84.3% | 91.5% | 0.0% |
+| hallucination-detection | 17 | 20 | 100.0% | 84.6% | 91.7% | 0.0% |
 | iac-security | 32 | 35 | 100.0% | 66.7% | 80.0% | 0.0% |
-| injection | 65 | 68 | 100.0% | 89.8% | 94.6% | 0.0% |
+| injection | 67 | 68 | 100.0% | 91.2% | 95.4% | 0.0% |
 | internationalization | 6 | 13 | 100.0% | 42.9% | 60.0% | 0.0% |
 | logging-privacy | 11 | 11 | 100.0% | 84.6% | 91.7% | 0.0% |
 | maintainability | 13 | 13 | 100.0% | 97.0% | 98.5% | 0.0% |
@@ -125,7 +125,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | rate-limiting | 10 | 12 | 100.0% | 85.7% | 92.3% | 0.0% |
 | reliability | 15 | 15 | 100.0% | 89.5% | 94.4% | 0.0% |
 | scalability | 13 | 14 | 100.0% | 88.1% | 93.7% | 0.0% |
-| security | 114 | 125 | 100.0% | 82.0% | 90.1% | 0.0% |
+| security | 120 | 125 | 100.0% | 85.1% | 91.9% | 0.0% |
 | software-development | 7 | 7 | 100.0% | 90.0% | 94.7% | 0.0% |
 | software-practices | 8 | 9 | 100.0% | 71.4% | 83.3% | 0.0% |
 | sovereignty | 3 | 4 | 100.0% | 75.0% | 85.7% | 0.0% |
@@ -161,7 +161,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ERR | 131 | 50 | 16 | 75.8% | 24.2% |
 | ETHICS | 12 | 9 | 1 | 90.0% | 10.0% |
 | FW | 25 | 6 | 1 | 85.7% | 14.3% |
-| HALLU | 25 | 23 | 0 | 100.0% | 0.0% |
+| HALLU | 45 | 41 | 2 | 95.3% | 4.7% |
 | I18N | 17 | 9 | 3 | 75.0% | 25.0% |
 | IAC | 92 | 74 | 8 | 90.2% | 9.8% |
 | INTENT | 55 | 0 | 7 | 0.0% | 100.0% |
@@ -174,7 +174,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | RATE | 45 | 14 | 2 | 87.5% | 12.5% |
 | REL | 100 | 38 | 5 | 88.4% | 11.6% |
 | SCALE | 156 | 45 | 15 | 75.0% | 25.0% |
-| SEC | 426 | 228 | 20 | 91.9% | 8.1% |
+| SEC | 456 | 246 | 22 | 91.8% | 8.2% |
 | SOV | 75 | 28 | 4 | 87.5% | 12.5% |
 | STRUCT | 18 | 14 | 3 | 82.4% | 17.6% |
 | SWDEV | 25 | 11 | 1 | 91.7% | 8.3% |
@@ -393,13 +393,9 @@ Any finding on these cases is a false positive.
 | cicd-insecure-workflow | medium | ci-cd | CICD-001 | — |
 | conc-ts-async-race | hard | concurrency | CONC-001 | — |
 | sec-deep-ssrf-java-url | medium | security | SEC-001 | — |
-| sec-deep-nosql-deleteMany | medium | injection | SEC-001 | — |
 | sec-deep-deserial-csharp-binary | medium | security | SEC-001 | — |
 | sec-deep-xxe-python-etree | medium | security | SEC-001 | — |
-| sec-deep-cors-wildcard-creds | easy | security | SEC-001 | — |
-| sec-deep-static-iv | hard | security | SEC-001 | — |
 | sec-deep-sqli-ruby-interpolation | easy | injection | SEC-001 | — |
-| sec-deep-cmdi-python-subprocess | easy | injection | SEC-001 | — |
 | sec-deep-xss-go-fprintf | easy | xss | SEC-001 | — |
 | err-deep-process-exit | medium | error-handling | ERR-001 | — |
 | conc-deep-missing-await | medium | concurrency | CONC-001 | — |
@@ -408,16 +404,12 @@ Any finding on these cases is a false positive.
 | cicd-no-test-stage-yaml | easy | ci-cd | CICD-001 | — |
 | cicd-hardcoded-creds-in-pipeline-yaml | easy | ci-cd | CICD-001 | — |
 | lang-go-fmt-errorf-no-wrap | medium | error-handling | ERR-001 | — |
-| lang-ruby-open-uri | medium | security | SEC-001 | — |
 | lang-csharp-insecure-deserialization | medium | security | SEC-001 | — |
 | lang-csharp-controller-no-auth | medium | auth | AUTH-001 | — |
 | lang-java-thread-unsafe-singleton | medium | concurrency | CONC-001 | — |
 | lang-python-assert-validation | medium | error-handling | ERR-001 | — |
-| lang-cpp-buffer-overflow | easy | security | SEC-001 | — |
 | lang-cpp-use-after-free | hard | security | SEC-001 | — |
 | lang-swift-force-unwrap-chain | easy | error-handling | ERR-001 | — |
-| lang-elixir-atom-leak | hard | security | SEC-001 | — |
-| lang-lua-global-pollution | medium | security | SEC-001 | — |
 | cfg-deep-env-no-validation | easy | configuration | CFG-001 | — |
 | iac-deep-terraform-no-logging | medium | iac-security | IAC-001 | — |
 | iac-deep-terraform-unencrypted-ebs | easy | iac-security | IAC-001 | — |
@@ -445,19 +437,9 @@ Any finding on these cases is a false positive.
 | i18n-deep-locale-dependent-sorting | hard | internationalization | I18N-001 | — |
 | hallu-deep-wrong-config-options | medium | hallucination | HALLU-001 | — |
 | hallu-deep-invented-css-properties | medium | hallucination | HALLU-001 | — |
-| hallu-deep-rust-fake-traits | hard | hallucination | HALLU-001 | — |
 | hallu-deep-csharp-fake-linq | medium | hallucination | HALLU-001 | — |
 | hallu-deep-terraform-fake-resources | hard | hallucination | HALLU-001 | — |
-| hallu-deep-webpack-fake-plugins | medium | hallucination | HALLU-001 | — |
-| hallu-deep-prisma-fake-methods | medium | hallucination | HALLU-001 | — |
 | hallu-deep-env-var-nonexistent | easy | hallucination | HALLU-001 | — |
-| hallu-deep-sql-fake-functions | medium | hallucination | HALLU-001 | — |
-| hallu-deep-aws-sdk-fake-calls | medium | hallucination | HALLU-001 | — |
-| hallu-deep-github-api-fake | hard | hallucination | HALLU-001 | — |
-| hallu-js-string-contains | easy | hallucination-detection | HALLU-001 | — |
-| hallu-rust-phantom-crate | hard | hallucination-detection | HALLU-001 | — |
-| hallu-java-list-stream-toArray | hard | hallucination-detection | HALLU-001 | — |
-| hallu-python-json-loads-file | easy | hallucination-detection | HALLU-001 | — |
 | struct-deeply-nested-conditionals-py | easy | code-structure | STRUCT-001 | — |
 | struct-long-parameter-list-go | easy | code-structure | STRUCT-001 | — |
 | agent-unrestricted-tool-access-ts | medium | agent-instructions | AGENT-001 | — |
@@ -481,7 +463,6 @@ Any finding on these cases is a false positive.
 | cost-oversized-lambda-py | easy | cost-effectiveness | COST-001 | — |
 | clean-well-documented-library-ts | easy | clean | — | DOC-900 |
 | hallu-python-typing-protocol | medium | hallucination-detection | HALLU-001 | — |
-| hallu-fetch-abort-method | easy | hallucination-detection | HALLU-001 | — |
 | struct-circular-dependency-ts | medium | code-structure | STRUCT-001 | — |
 | doc-no-api-changelog-ts | medium | documentation | DOC-001 | — |
 | cloud-singleton-state-ts | medium | cloud-readiness | CLOUD-001 | — |
@@ -494,7 +475,6 @@ Any finding on these cases is a false positive.
 | conc-async-generator-deadlock-py | hard | concurrency | CONC-001 | — |
 | cost-no-resource-cleanup-py | hard | cost-effectiveness | COST-001 | — |
 | porta-os-specific-path-sep-ts | easy | portability | PORTA-001 | — |
-| hallu-node-crypto-sign-method | medium | hallucination-detection | HALLU-001 | — |
 | hallu-java-stream-filterMap | medium | hallucination-detection | HALLU-001 | — |
 | i18n-string-length-validation-ts | hard | internationalization | I18N-001 | — |
 | comp-no-license-header-ts | easy | compliance | COMP-001 | — |
