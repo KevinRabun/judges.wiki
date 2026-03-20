@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-20T14:05:29.981Z · v3.119.0
+> Auto-generated on 2026-03-20T14:50:09.075Z · v3.119.0
 
 ## How to Read This Report
 
@@ -44,17 +44,17 @@ vary across runs and models.
 
 | Metric | Value |
 |--------|-------|
-| Overall Grade | 🟡 **B** |
+| Overall Grade | 🟢 **A** |
 | Test Cases | 1048 |
-| Detection Rate | 87.9% (921/1048) |
+| Detection Rate | 88.7% (930/1048) |
 | Precision (lenient) | 99.8% |
-| Recall (lenient) | 81.3% |
-| F1 Score (lenient) | 89.6% |
+| Recall (lenient) | 81.9% |
+| F1 Score (lenient) | 90.0% |
 | Precision (strict) | 99.8% |
-| Recall (strict) | 69.3% |
-| F1 Score (strict) | 81.8% |
-| True Positives | 1215 (strict: 1036) |
-| False Negatives | 279 (strict: 458) |
+| Recall (strict) | 69.9% |
+| F1 Score (strict) | 82.3% |
+| True Positives | 1224 (strict: 1045) |
+| False Negatives | 270 (strict: 449) |
 | False Positives | 2 |
 
 ## False Positive Rate
@@ -68,9 +68,9 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 332 | 372 | 89.2% |
-| medium | 412 | 469 | 87.8% |
-| hard | 177 | 207 | 85.5% |
+| easy | 333 | 372 | 89.5% |
+| medium | 418 | 469 | 89.1% |
+| hard | 179 | 207 | 86.5% |
 
 ## Results by Category
 
@@ -112,8 +112,8 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ethics-bias | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
 | framework-safety | 11 | 11 | 100.0% | 88.0% | 93.6% | 0.0% |
 | framework-security | 2 | 2 | 100.0% | 88.9% | 94.1% | 0.0% |
-| hallucination | 16 | 32 | 100.0% | 62.7% | 77.1% | 0.0% |
-| hallucination-detection | 7 | 20 | 100.0% | 46.2% | 63.2% | 0.0% |
+| hallucination | 21 | 32 | 100.0% | 72.5% | 84.1% | 0.0% |
+| hallucination-detection | 11 | 20 | 100.0% | 61.5% | 76.2% | 0.0% |
 | iac-security | 32 | 35 | 100.0% | 66.7% | 80.0% | 0.0% |
 | injection | 65 | 68 | 100.0% | 89.8% | 94.6% | 0.0% |
 | internationalization | 6 | 13 | 100.0% | 42.9% | 60.0% | 0.0% |
@@ -161,7 +161,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ERR | 131 | 50 | 16 | 75.8% | 24.2% |
 | ETHICS | 12 | 9 | 1 | 90.0% | 10.0% |
 | FW | 25 | 6 | 1 | 85.7% | 14.3% |
-| HALLU | 9 | 7 | 0 | 100.0% | 0.0% |
+| HALLU | 25 | 23 | 0 | 100.0% | 0.0% |
 | I18N | 17 | 9 | 3 | 75.0% | 25.0% |
 | IAC | 92 | 74 | 8 | 90.2% | 9.8% |
 | INTENT | 55 | 0 | 7 | 0.0% | 100.0% |
@@ -445,25 +445,17 @@ Any finding on these cases is a false positive.
 | i18n-deep-locale-dependent-sorting | hard | internationalization | I18N-001 | — |
 | hallu-deep-wrong-config-options | medium | hallucination | HALLU-001 | — |
 | hallu-deep-invented-css-properties | medium | hallucination | HALLU-001 | — |
-| hallu-deep-python-nonexistent-imports | easy | hallucination | HALLU-001 | — |
-| hallu-deep-promise-methods | medium | hallucination | HALLU-001 | — |
-| hallu-deep-typescript-fake-utility-types | hard | hallucination | HALLU-001 | — |
 | hallu-deep-rust-fake-traits | hard | hallucination | HALLU-001 | — |
-| hallu-deep-java-stream-api | medium | hallucination | HALLU-001 | — |
 | hallu-deep-csharp-fake-linq | medium | hallucination | HALLU-001 | — |
 | hallu-deep-terraform-fake-resources | hard | hallucination | HALLU-001 | — |
 | hallu-deep-webpack-fake-plugins | medium | hallucination | HALLU-001 | — |
 | hallu-deep-prisma-fake-methods | medium | hallucination | HALLU-001 | — |
 | hallu-deep-env-var-nonexistent | easy | hallucination | HALLU-001 | — |
 | hallu-deep-sql-fake-functions | medium | hallucination | HALLU-001 | — |
-| hallu-deep-node-fake-modules | medium | hallucination | HALLU-001 | — |
 | hallu-deep-aws-sdk-fake-calls | medium | hallucination | HALLU-001 | — |
 | hallu-deep-github-api-fake | hard | hallucination | HALLU-001 | — |
-| hallu-crypto-hash-method | medium | hallucination-detection | HALLU-001 | — |
 | hallu-js-string-contains | easy | hallucination-detection | HALLU-001 | — |
-| hallu-python-os-makedirs-exist | medium | hallucination-detection | HALLU-001 | — |
 | hallu-rust-phantom-crate | hard | hallucination-detection | HALLU-001 | — |
-| hallu-python-requests-async | medium | hallucination-detection | HALLU-001 | — |
 | hallu-java-list-stream-toArray | hard | hallucination-detection | HALLU-001 | — |
 | hallu-python-json-loads-file | easy | hallucination-detection | HALLU-001 | — |
 | struct-deeply-nested-conditionals-py | easy | code-structure | STRUCT-001 | — |
@@ -509,7 +501,6 @@ Any finding on these cases is a false positive.
 | clean-well-tested-utility-ts | medium | clean | — | DOC-900 |
 | doc-jsdoc-param-mismatch-ts | easy | documentation | DOC-001 | — |
 | db-concurrent-counter-no-lock-py | medium | database | DB-001 | — |
-| hallu-go-generics-constraint-go | hard | hallucination-detection | HALLU-001 | — |
 | hallu-css-parent-selector | easy | hallucination-detection | HALLU-001 | — |
 | cfg-env-not-validated-ts | easy | configuration | CFG-001 | — |
 | adv-iac-s3-no-versioning-hcl | easy | iac-security | IAC-001 | — |
