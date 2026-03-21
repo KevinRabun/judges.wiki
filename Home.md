@@ -6,7 +6,7 @@ It combines **deterministic pattern matching & AST analysis** (instant, offline,
 
 [![npm](https://img.shields.io/npm/v/@kevinrabun/judges)](https://www.npmjs.com/package/@kevinrabun/judges)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Tests](https://img.shields.io/badge/tests-1666-brightgreen)](https://github.com/KevinRabun/judges/actions)
+[![Tests](https://img.shields.io/badge/tests-2481-brightgreen)](https://github.com/KevinRabun/judges/actions)
 
 ---
 
@@ -24,22 +24,22 @@ Each judge is a domain expert covering a distinct area of code quality:
 
 | Domain | Judges |
 |---|---|
-| **Security** | Cybersecurity, Authentication, Data Security, Logging Privacy |
-| **Code Quality** | Error Handling, Maintainability, Code Structure, Software Practices |
-| **Architecture** | API Design, Scalability, Reliability, Concurrency, Caching, Database |
-| **Cloud & Infra** | Cloud Readiness, Configuration, Portability, IaC Security, CI/CD |
+| **Security** | Security, Cybersecurity, Authentication, Data Security, Logging Privacy |
+| **Code Quality** | Error Handling, Maintainability, Code Structure, Software Practices, Logic Review, Over-Engineering |
+| **Architecture** | API Design, API Contract, Scalability, Reliability, Concurrency, Caching, Database |
+| **Cloud & Infra** | Cloud Readiness, Configuration Management, Portability, IaC Security, CI/CD, Observability |
 | **Performance** | Performance, Cost Effectiveness, Rate Limiting |
 | **Compliance** | Compliance, Data Sovereignty, Ethics & Bias |
 | **User-Facing** | Accessibility, Internationalization, UX, Documentation |
-| **AI-Specific** | AI Code Safety, Hallucination Detection, Agent Security, Framework Safety |
-| **Testing** | Testing, Dependency Health, Backwards Compatibility |
-| **Supply Chain** | Supply Chain Security |
+| **AI-Specific** | AI Code Safety, Hallucination Detection, Agent Instructions, Framework Safety, Intent Alignment, Model Fingerprint, Multi-Turn Coherence |
+| **Testing & Dependencies** | Testing, Dependency Health, Backwards Compatibility |
+| **Meta** | False Positive Review |
 
 ---
 
 ## Key Features
 
-- **114 deterministic auto-fix patches** — instant, offline, zero LLM cost
+- **200+ deterministic auto-fix patches** — instant, offline, zero LLM cost
 - **Plain-language findings** with What / Why / Next for every issue
 - **SARIF output** — upload directly to GitHub Code Scanning
 - **MCP native** — works inside VS Code Copilot, Claude Desktop, Cursor, and any MCP client
@@ -83,17 +83,15 @@ Or use as an MCP server with any compatible client:
 
 ## Benchmark Results
 
-The deterministic benchmark suite (L1) tests all 45 judges across **1,048 test cases** — including 191 clean-code false positive tests.
+The deterministic benchmark suite (L1) tests all 45 judges across **1,048 test cases** — including 191 clean-code false-positive tests.
 
 | Metric | Result |
 |---|---|
 | **Overall Grade** | 🟢 **A** |
-| **Detection Rate** | 100.0% (1,048 / 1,048) |
-| **F1 Score (lenient)** | 94.0% |
-| **False Positive Rate** | 0.0% |
-| **Clean Code FP Rate** | 0 / 191 cases |
-
-Detection by difficulty: **100%** across easy, medium, and hard cases.
+| **F1 Score** | 90.9% |
+| **Precision** | 99.8% |
+| **Recall** | 83.4% |
+| **Test Suite** | 2,481 tests passing |
 
 👉 **[View the full Benchmark Report](Benchmark-Report)**
 
