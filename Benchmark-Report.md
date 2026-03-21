@@ -38,6 +38,14 @@ vary across runs and models.
 | **Lenient matching** | A finding matches if its rule prefix matches (e.g., CYBER-005 matches expected CYBER-001). |
 | **Strict matching** | A finding matches only with the exact rule ID. |
 
+> **Why precision/recall/F1 for a deterministic system?** These metrics are standard for
+> evaluating any detection system — including SAST tools like Semgrep, CodeQL, and ESLint —
+> not just ML classifiers. Layer 1 recall is intentionally below 100% because the benchmark
+> includes cases that require semantic understanding beyond pattern matching (e.g., logical
+> flaws, cross-file data flows, novel vulnerability patterns). These cases measure the gap
+> that Layer 2 (LLM deep review) is designed to fill. Precision and recall together show
+> exactly where deterministic analysis ends and LLM analysis begins.
+
 ---
 
 ## Layer 1 — Deterministic Analysis
