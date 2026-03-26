@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-26T19:38:02.131Z · v3.123.2
+> Auto-generated on 2026-03-26T22:59:21.069Z · v3.123.3
 
 ## How to Read This Report
 
@@ -46,14 +46,14 @@ vary across runs and models.
 |--------|-------|
 | Overall Grade | 🟢 **A** |
 | Test Cases | 1048 |
-| Detection Rate | 90.1% (944/1048) |
+| Detection Rate | 90.0% (943/1048) |
 | Precision (lenient) | 99.8% |
-| Recall (lenient) | 82.8% |
+| Recall (lenient) | 82.7% |
 | F1 Score (lenient) | 90.5% |
 | Precision (strict) | 99.8% |
-| Recall (strict) | 70.4% |
-| F1 Score (strict) | 82.6% |
-| True Positives | 1229 (strict: 1045) |
+| Recall (strict) | 70.3% |
+| F1 Score (strict) | 82.5% |
+| True Positives | 1221 (strict: 1037) |
 | False Negatives | 255 (strict: 439) |
 | False Positives | 2 |
 
@@ -69,7 +69,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
 | easy | 337 | 372 | 90.6% |
-| medium | 422 | 469 | 90.0% |
+| medium | 421 | 469 | 89.8% |
 | hard | 185 | 207 | 89.4% |
 
 ## Results by Category
@@ -88,8 +88,8 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | api-design | 8 | 9 | 100.0% | 90.9% | 95.2% | 0.0% |
 | auth | 41 | 42 | 100.0% | 86.6% | 92.8% | 0.0% |
 | backwards-compatibility | 6 | 8 | 100.0% | 80.0% | 88.9% | 0.0% |
-| caching | 10 | 11 | 100.0% | 81.5% | 89.8% | 0.0% |
-| ci-cd | 4 | 9 | 100.0% | 41.7% | 58.8% | 0.0% |
+| caching | 10 | 11 | 100.0% | 80.0% | 88.9% | 0.0% |
+| ci-cd | 4 | 9 | 100.0% | 36.4% | 53.3% | 0.0% |
 | cicd | 4 | 6 | 100.0% | 71.4% | 83.3% | 0.0% |
 | clean | 189 | 191 | 85.7% | 100.0% | 92.3% | 14.3% |
 | cloud | 2 | 6 | 100.0% | 37.5% | 54.5% | 0.0% |
@@ -106,7 +106,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | database | 15 | 16 | 100.0% | 87.9% | 93.5% | 0.0% |
 | dependencies | 1 | 1 | 100.0% | 100.0% | 100.0% | 0.0% |
 | dependency-health | 8 | 9 | 100.0% | 90.0% | 94.7% | 0.0% |
-| documentation | 11 | 17 | 100.0% | 72.7% | 84.2% | 0.0% |
+| documentation | 11 | 17 | 100.0% | 71.4% | 83.3% | 0.0% |
 | error-handling | 29 | 33 | 100.0% | 89.7% | 94.6% | 0.0% |
 | ethics | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
 | ethics-bias | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
@@ -118,7 +118,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | injection | 67 | 68 | 100.0% | 91.2% | 95.4% | 0.0% |
 | internationalization | 6 | 13 | 100.0% | 42.9% | 60.0% | 0.0% |
 | logging-privacy | 11 | 11 | 100.0% | 84.6% | 91.7% | 0.0% |
-| maintainability | 13 | 13 | 100.0% | 97.0% | 98.5% | 0.0% |
+| maintainability | 13 | 13 | 100.0% | 96.9% | 98.4% | 0.0% |
 | observability | 9 | 11 | 100.0% | 79.2% | 88.4% | 0.0% |
 | performance | 24 | 24 | 100.0% | 96.9% | 98.4% | 0.0% |
 | portability | 9 | 12 | 100.0% | 71.4% | 83.3% | 0.0% |
@@ -127,13 +127,13 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | scalability | 13 | 14 | 100.0% | 88.1% | 93.7% | 0.0% |
 | security | 120 | 125 | 100.0% | 85.1% | 91.9% | 0.0% |
 | software-development | 6 | 7 | 100.0% | 80.0% | 88.9% | 0.0% |
-| software-practices | 8 | 9 | 100.0% | 71.4% | 83.3% | 0.0% |
+| software-practices | 8 | 9 | 100.0% | 69.2% | 81.8% | 0.0% |
 | sovereignty | 3 | 4 | 100.0% | 75.0% | 85.7% | 0.0% |
 | structure | 1 | 1 | 100.0% | 100.0% | 100.0% | 0.0% |
 | supply-chain | 1 | 2 | 100.0% | 66.7% | 80.0% | 0.0% |
 | testing | 18 | 18 | 100.0% | 100.0% | 100.0% | 0.0% |
 | user-experience | 1 | 2 | 100.0% | 33.3% | 50.0% | 0.0% |
-| ux | 12 | 12 | 100.0% | 77.8% | 87.5% | 0.0% |
+| ux | 11 | 12 | 100.0% | 76.5% | 86.7% | 0.0% |
 | xss | 10 | 11 | 100.0% | 89.5% | 94.4% | 0.0% |
 
 ## Results by Judge
@@ -147,7 +147,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | AUTH | 64 | 44 | 20 | 68.8% | 31.3% |
 | CACHE | 18 | 8 | 10 | 44.4% | 55.6% |
 | CFG | 9 | 2 | 7 | 22.2% | 77.8% |
-| CICD | 22 | 4 | 18 | 18.2% | 81.8% |
+| CICD | 22 | 3 | 19 | 13.6% | 86.4% |
 | CLOUD | 44 | 10 | 34 | 22.7% | 77.3% |
 | COMP | 78 | 25 | 53 | 32.1% | 67.9% |
 | COMPAT | 24 | 9 | 15 | 37.5% | 62.5% |
@@ -167,18 +167,18 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | INTENT | 46 | 0 | 46 | 0.0% | 100.0% |
 | LOGIC | 20 | 10 | 10 | 50.0% | 50.0% |
 | LOGPRIV | 30 | 13 | 17 | 43.3% | 56.7% |
-| MAINT | 15 | 11 | 4 | 73.3% | 26.7% |
-| OBS | 96 | 23 | 73 | 24.0% | 76.0% |
+| MAINT | 15 | 10 | 5 | 66.7% | 33.3% |
+| OBS | 96 | 22 | 74 | 22.9% | 77.1% |
 | PERF | 117 | 53 | 64 | 45.3% | 54.7% |
 | PORTA | 56 | 18 | 38 | 32.1% | 67.9% |
 | RATE | 44 | 13 | 31 | 29.5% | 70.5% |
 | REL | 98 | 37 | 61 | 37.8% | 62.2% |
 | SCALE | 141 | 39 | 102 | 27.7% | 72.3% |
-| SEC | 306 | 170 | 136 | 55.6% | 44.4% |
+| SEC | 306 | 167 | 139 | 54.6% | 45.4% |
 | SOV | 61 | 18 | 43 | 29.5% | 70.5% |
 | STRUCT | 13 | 9 | 4 | 69.2% | 30.8% |
-| SWDEV | 25 | 11 | 14 | 44.0% | 56.0% |
-| TEST | 57 | 27 | 30 | 47.4% | 52.6% |
+| SWDEV | 25 | 10 | 15 | 40.0% | 60.0% |
+| TEST | 57 | 26 | 31 | 45.6% | 54.4% |
 | UX | 58 | 12 | 46 | 20.7% | 79.3% |
 
 ## Clean Code (False Positive Tests)
@@ -430,6 +430,7 @@ Any finding on these cases is a false positive.
 | i18n-deep-date-format-hardcoded | medium | internationalization | I18N-001 | — |
 | i18n-deep-string-concat-plurals | medium | internationalization | I18N-001 | — |
 | i18n-deep-regex-ascii-only | medium | internationalization | I18N-001 | — |
+| ux-deep-inconsistent-error-messages | medium | ux | UX-001 | — |
 | comp-deep-right-to-erasure-missing | hard | compliance | COMP-001 | — |
 | comp-deep-biometric-no-consent | hard | compliance | COMP-001 | — |
 | sov-deep-cdn-no-geo-restriction | hard | sovereignty | SOV-001 | — |
