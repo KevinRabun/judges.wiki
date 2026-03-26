@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-23T16:15:28.870Z · v3.122.0
+> Auto-generated on 2026-03-26T19:23:02.246Z · v3.123.0
 
 ## How to Read This Report
 
@@ -46,15 +46,15 @@ vary across runs and models.
 |--------|-------|
 | Overall Grade | 🟢 **A** |
 | Test Cases | 1048 |
-| Detection Rate | 90.6% (950/1048) |
+| Detection Rate | 90.1% (944/1048) |
 | Precision (lenient) | 99.8% |
-| Recall (lenient) | 83.3% |
-| F1 Score (lenient) | 90.8% |
+| Recall (lenient) | 82.8% |
+| F1 Score (lenient) | 90.5% |
 | Precision (strict) | 99.8% |
-| Recall (strict) | 71.0% |
-| F1 Score (strict) | 83.0% |
-| True Positives | 1245 (strict: 1061) |
-| False Negatives | 249 (strict: 433) |
+| Recall (strict) | 70.4% |
+| F1 Score (strict) | 82.6% |
+| True Positives | 1229 (strict: 1045) |
+| False Negatives | 255 (strict: 439) |
 | False Positives | 2 |
 
 ## False Positive Rate
@@ -68,8 +68,8 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Difficulty | Detected | Total | Rate |
 |------------|----------|-------|------|
-| easy | 339 | 372 | 91.1% |
-| medium | 426 | 469 | 90.8% |
+| easy | 337 | 372 | 90.6% |
+| medium | 422 | 469 | 90.0% |
 | hard | 185 | 207 | 89.4% |
 
 ## Results by Category
@@ -90,12 +90,12 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | backwards-compatibility | 6 | 8 | 100.0% | 80.0% | 88.9% | 0.0% |
 | caching | 10 | 11 | 100.0% | 81.5% | 89.8% | 0.0% |
 | ci-cd | 4 | 9 | 100.0% | 41.7% | 58.8% | 0.0% |
-| cicd | 5 | 6 | 100.0% | 87.5% | 93.3% | 0.0% |
+| cicd | 4 | 6 | 100.0% | 71.4% | 83.3% | 0.0% |
 | clean | 189 | 191 | 85.7% | 100.0% | 92.3% | 14.3% |
-| cloud | 3 | 6 | 100.0% | 50.0% | 66.7% | 0.0% |
+| cloud | 2 | 6 | 100.0% | 37.5% | 54.5% | 0.0% |
 | cloud-readiness | 7 | 8 | 100.0% | 73.3% | 84.6% | 0.0% |
 | code-quality | 4 | 4 | 100.0% | 90.0% | 94.7% | 0.0% |
-| code-structure | 6 | 9 | 100.0% | 61.5% | 76.2% | 0.0% |
+| code-structure | 5 | 9 | 100.0% | 41.7% | 58.8% | 0.0% |
 | compatibility | 4 | 4 | 100.0% | 100.0% | 100.0% | 0.0% |
 | compliance | 12 | 16 | 100.0% | 78.9% | 88.2% | 0.0% |
 | concurrency | 21 | 25 | 100.0% | 85.7% | 92.3% | 0.0% |
@@ -105,14 +105,14 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | data-sovereignty | 8 | 8 | 100.0% | 76.5% | 86.7% | 0.0% |
 | database | 15 | 16 | 100.0% | 87.9% | 93.5% | 0.0% |
 | dependencies | 1 | 1 | 100.0% | 100.0% | 100.0% | 0.0% |
-| dependency-health | 8 | 9 | 100.0% | 81.8% | 90.0% | 0.0% |
+| dependency-health | 8 | 9 | 100.0% | 90.0% | 94.7% | 0.0% |
 | documentation | 11 | 17 | 100.0% | 72.7% | 84.2% | 0.0% |
 | error-handling | 29 | 33 | 100.0% | 89.7% | 94.6% | 0.0% |
 | ethics | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
 | ethics-bias | 4 | 8 | 100.0% | 50.0% | 66.7% | 0.0% |
 | framework-safety | 11 | 11 | 100.0% | 88.0% | 93.6% | 0.0% |
 | framework-security | 2 | 2 | 100.0% | 88.9% | 94.1% | 0.0% |
-| hallucination | 27 | 32 | 100.0% | 84.3% | 91.5% | 0.0% |
+| hallucination | 25 | 32 | 100.0% | 77.3% | 87.2% | 0.0% |
 | hallucination-detection | 17 | 20 | 100.0% | 84.6% | 91.7% | 0.0% |
 | iac-security | 32 | 35 | 100.0% | 66.7% | 80.0% | 0.0% |
 | injection | 67 | 68 | 100.0% | 91.2% | 95.4% | 0.0% |
@@ -126,7 +126,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | reliability | 15 | 15 | 100.0% | 89.5% | 94.4% | 0.0% |
 | scalability | 13 | 14 | 100.0% | 88.1% | 93.7% | 0.0% |
 | security | 120 | 125 | 100.0% | 85.1% | 91.9% | 0.0% |
-| software-development | 7 | 7 | 100.0% | 90.0% | 94.7% | 0.0% |
+| software-development | 6 | 7 | 100.0% | 80.0% | 88.9% | 0.0% |
 | software-practices | 8 | 9 | 100.0% | 71.4% | 83.3% | 0.0% |
 | sovereignty | 3 | 4 | 100.0% | 75.0% | 85.7% | 0.0% |
 | structure | 1 | 1 | 100.0% | 100.0% | 100.0% | 0.0% |
@@ -140,46 +140,46 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 
 | Judge | Findings | TP | FP | Precision | FP Rate |
 |-------|----------|-----|-----|-----------|---------|
-| A11Y | 54 | 38 | 7 | 84.4% | 15.6% |
-| AGENT | 3 | 3 | 0 | 100.0% | 0.0% |
-| AICS | 182 | 64 | 9 | 87.7% | 12.3% |
-| API | 204 | 45 | 16 | 73.8% | 26.2% |
-| AUTH | 66 | 46 | 1 | 97.9% | 2.1% |
-| CACHE | 20 | 11 | 2 | 84.6% | 15.4% |
-| CFG | 9 | 2 | 0 | 100.0% | 0.0% |
-| CICD | 22 | 4 | 0 | 100.0% | 0.0% |
-| CLOUD | 50 | 12 | 1 | 92.3% | 7.7% |
-| COMP | 99 | 40 | 4 | 90.9% | 9.1% |
-| COMPAT | 26 | 10 | 0 | 100.0% | 0.0% |
-| CONC | 75 | 29 | 7 | 80.6% | 19.4% |
-| COST | 88 | 31 | 11 | 73.8% | 26.2% |
-| CYBER | 410 | 291 | 22 | 93.0% | 7.0% |
-| DATA | 187 | 64 | 4 | 94.1% | 5.9% |
-| DB | 83 | 35 | 2 | 94.6% | 5.4% |
-| DEPS | 24 | 17 | 4 | 81.0% | 19.0% |
-| DOC | 132 | 18 | 29 | 38.3% | 61.7% |
-| ERR | 131 | 50 | 16 | 75.8% | 24.2% |
-| ETHICS | 12 | 9 | 1 | 90.0% | 10.0% |
-| FW | 25 | 6 | 1 | 85.7% | 14.3% |
-| HALLU | 45 | 41 | 2 | 95.3% | 4.7% |
-| I18N | 17 | 9 | 3 | 75.0% | 25.0% |
-| IAC | 92 | 74 | 8 | 90.2% | 9.8% |
-| INTENT | 55 | 0 | 7 | 0.0% | 100.0% |
-| LOGIC | 22 | 10 | 1 | 90.9% | 9.1% |
-| LOGPRIV | 43 | 21 | 5 | 80.8% | 19.2% |
-| MAINT | 15 | 11 | 2 | 84.6% | 15.4% |
-| OBS | 96 | 23 | 5 | 82.1% | 17.9% |
-| PERF | 127 | 59 | 13 | 81.9% | 18.1% |
-| PORTA | 75 | 27 | 8 | 77.1% | 22.9% |
-| RATE | 45 | 14 | 2 | 87.5% | 12.5% |
-| REL | 100 | 38 | 5 | 88.4% | 11.6% |
-| SCALE | 156 | 45 | 15 | 75.0% | 25.0% |
-| SEC | 456 | 246 | 22 | 91.8% | 8.2% |
-| SOV | 75 | 28 | 4 | 87.5% | 12.5% |
-| STRUCT | 18 | 14 | 3 | 82.4% | 17.6% |
-| SWDEV | 25 | 11 | 1 | 91.7% | 8.3% |
-| TEST | 69 | 39 | 12 | 76.5% | 23.5% |
-| UX | 67 | 18 | 7 | 72.0% | 28.0% |
+| A11Y | 34 | 20 | 14 | 58.8% | 41.2% |
+| AGENT | 2 | 2 | 0 | 100.0% | 0.0% |
+| AICS | 148 | 38 | 110 | 25.7% | 74.3% |
+| API | 154 | 31 | 123 | 20.1% | 79.9% |
+| AUTH | 64 | 44 | 20 | 68.8% | 31.3% |
+| CACHE | 18 | 8 | 10 | 44.4% | 55.6% |
+| CFG | 9 | 2 | 7 | 22.2% | 77.8% |
+| CICD | 22 | 4 | 18 | 18.2% | 81.8% |
+| CLOUD | 44 | 10 | 34 | 22.7% | 77.3% |
+| COMP | 78 | 25 | 53 | 32.1% | 67.9% |
+| COMPAT | 24 | 9 | 15 | 37.5% | 62.5% |
+| CONC | 67 | 24 | 43 | 35.8% | 64.2% |
+| COST | 78 | 27 | 51 | 34.6% | 65.4% |
+| CYBER | 328 | 236 | 92 | 72.0% | 28.0% |
+| DATA | 152 | 52 | 100 | 34.2% | 65.8% |
+| DB | 59 | 27 | 32 | 45.8% | 54.2% |
+| DEPS | 20 | 12 | 8 | 60.0% | 40.0% |
+| DOC | 124 | 11 | 113 | 8.9% | 91.1% |
+| ERR | 126 | 49 | 77 | 38.9% | 61.1% |
+| ETHICS | 12 | 9 | 3 | 75.0% | 25.0% |
+| FW | 19 | 4 | 15 | 21.1% | 78.9% |
+| HALLU | 28 | 24 | 4 | 85.7% | 14.3% |
+| I18N | 14 | 6 | 8 | 42.9% | 57.1% |
+| IAC | 48 | 34 | 14 | 70.8% | 29.2% |
+| INTENT | 46 | 0 | 46 | 0.0% | 100.0% |
+| LOGIC | 20 | 10 | 10 | 50.0% | 50.0% |
+| LOGPRIV | 30 | 13 | 17 | 43.3% | 56.7% |
+| MAINT | 15 | 11 | 4 | 73.3% | 26.7% |
+| OBS | 96 | 23 | 73 | 24.0% | 76.0% |
+| PERF | 117 | 53 | 64 | 45.3% | 54.7% |
+| PORTA | 56 | 18 | 38 | 32.1% | 67.9% |
+| RATE | 44 | 13 | 31 | 29.5% | 70.5% |
+| REL | 98 | 37 | 61 | 37.8% | 62.2% |
+| SCALE | 141 | 39 | 102 | 27.7% | 72.3% |
+| SEC | 306 | 170 | 136 | 55.6% | 44.4% |
+| SOV | 61 | 18 | 43 | 29.5% | 70.5% |
+| STRUCT | 13 | 9 | 4 | 69.2% | 30.8% |
+| SWDEV | 25 | 11 | 14 | 44.0% | 56.0% |
+| TEST | 57 | 27 | 30 | 47.4% | 52.6% |
+| UX | 58 | 12 | 46 | 20.7% | 79.3% |
 
 ## Clean Code (False Positive Tests)
 
@@ -399,6 +399,7 @@ Any finding on these cases is a false positive.
 | sec-deep-xss-go-fprintf | easy | xss | SEC-001 | — |
 | err-deep-process-exit | medium | error-handling | ERR-001 | — |
 | conc-deep-missing-await | medium | concurrency | CONC-001 | — |
+| cicd-deep-insecure-workflow-patterns | medium | cicd | SEC-001 | — |
 | obs-no-trace-spans-java | medium | observability | OBS-001 | — |
 | doc-outdated-readme-example-py | medium | documentation | DOC-001 | — |
 | cicd-no-test-stage-yaml | easy | ci-cd | CICD-001 | — |
@@ -410,6 +411,7 @@ Any finding on these cases is a false positive.
 | lang-python-assert-validation | medium | error-handling | ERR-001 | — |
 | lang-cpp-use-after-free | hard | security | SEC-001 | — |
 | lang-swift-force-unwrap-chain | easy | error-handling | ERR-001 | — |
+| cloud-deep-aws-wildcard-iam | easy | cloud | IAC-001 | — |
 | cfg-deep-env-no-validation | easy | configuration | CFG-001 | — |
 | iac-deep-terraform-no-logging | medium | iac-security | IAC-001 | — |
 | iac-deep-terraform-unencrypted-ebs | easy | iac-security | IAC-001 | — |
@@ -435,12 +437,16 @@ Any finding on these cases is a false positive.
 | ethics-deep-algorithmic-bias-hiring | hard | ethics | ETHICS-001 | — |
 | deps-deep-typosquat-risk | easy | dependency-health | DEPS-001 | — |
 | i18n-deep-locale-dependent-sorting | hard | internationalization | I18N-001 | — |
+| hallu-deep-fake-api-import | medium | hallucination | HALLU-001 | — |
+| hallu-deep-nonexistent-method | easy | hallucination | HALLU-001 | — |
 | hallu-deep-wrong-config-options | medium | hallucination | HALLU-001 | — |
 | hallu-deep-invented-css-properties | medium | hallucination | HALLU-001 | — |
+| swdev-deep-god-class | medium | software-development | MAINT-001 | — |
 | hallu-deep-csharp-fake-linq | medium | hallucination | HALLU-001 | — |
 | hallu-deep-terraform-fake-resources | hard | hallucination | HALLU-001 | — |
 | hallu-deep-env-var-nonexistent | easy | hallucination | HALLU-001 | — |
 | struct-deeply-nested-conditionals-py | easy | code-structure | STRUCT-001 | — |
+| struct-god-class-java | medium | code-structure | STRUCT-001, MAINT-001, DOC-001 | — |
 | struct-long-parameter-list-go | easy | code-structure | STRUCT-001 | — |
 | agent-unrestricted-tool-access-ts | medium | agent-instructions | AGENT-001 | — |
 | agent-system-prompt-injection-py | hard | agent-instructions | AGENT-001 | — |
