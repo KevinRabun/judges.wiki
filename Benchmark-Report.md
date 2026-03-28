@@ -1,6 +1,6 @@
 # Judges Panel — Benchmark Report
 
-> Auto-generated on 2026-03-28T12:44:01.464Z · v3.124.0
+> Auto-generated on 2026-03-28T13:51:21.235Z · v3.124.1
 
 ## How to Read This Report
 
@@ -48,13 +48,13 @@ vary across runs and models.
 | Test Cases | 1048 |
 | Detection Rate | 90.0% (943/1048) |
 | Precision (lenient) | 99.8% |
-| Recall (lenient) | 82.7% |
+| Recall (lenient) | 82.8% |
 | F1 Score (lenient) | 90.5% |
 | Precision (strict) | 99.8% |
 | Recall (strict) | 70.3% |
 | F1 Score (strict) | 82.5% |
-| True Positives | 1221 (strict: 1037) |
-| False Negatives | 255 (strict: 439) |
+| True Positives | 1222 (strict: 1038) |
+| False Negatives | 254 (strict: 438) |
 | False Positives | 2 |
 
 ## False Positive Rate
@@ -86,7 +86,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | ai-security | 2 | 2 | 100.0% | 80.0% | 88.9% | 0.0% |
 | ai-test-quality | 2 | 2 | 100.0% | 100.0% | 100.0% | 0.0% |
 | api-design | 8 | 9 | 100.0% | 90.9% | 95.2% | 0.0% |
-| auth | 41 | 42 | 100.0% | 86.6% | 92.8% | 0.0% |
+| auth | 41 | 42 | 100.0% | 87.8% | 93.5% | 0.0% |
 | backwards-compatibility | 6 | 8 | 100.0% | 80.0% | 88.9% | 0.0% |
 | caching | 10 | 11 | 100.0% | 80.0% | 88.9% | 0.0% |
 | ci-cd | 4 | 9 | 100.0% | 36.4% | 53.3% | 0.0% |
@@ -144,7 +144,7 @@ Lower is better. Industry-standard SAST tools typically range from 20-60% FP rat
 | AGENT | 2 | 2 | 0 | 100.0% | 0.0% |
 | AICS | 148 | 38 | 110 | 25.7% | 74.3% |
 | API | 154 | 31 | 123 | 20.1% | 79.9% |
-| AUTH | 64 | 44 | 20 | 68.8% | 31.3% |
+| AUTH | 66 | 45 | 21 | 68.2% | 31.8% |
 | CACHE | 18 | 8 | 10 | 44.4% | 55.6% |
 | CFG | 9 | 2 | 7 | 22.2% | 77.8% |
 | CICD | 22 | 3 | 19 | 13.6% | 86.4% |
