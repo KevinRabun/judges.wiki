@@ -6,7 +6,7 @@ It combines **deterministic pattern matching & AST analysis** (instant, offline,
 
 [![npm](https://img.shields.io/npm/v/@kevinrabun/judges)](https://www.npmjs.com/package/@kevinrabun/judges)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Tests](https://img.shields.io/badge/tests-2481-brightgreen)](https://github.com/KevinRabun/judges/actions)
+[![Tests](https://img.shields.io/badge/tests-3614-brightgreen)](https://github.com/KevinRabun/judges/actions)
 
 ---
 
@@ -91,7 +91,7 @@ The deterministic benchmark suite (L1) tests all 45 judges across **1,048 test c
 | **F1 Score** | 90.9% |
 | **Precision** | 99.8% |
 | **Recall** | 83.4% |
-| **Test Suite** | 2,481 tests passing |
+| **Test Suite** | 3,614 tests passing |
 
 👉 **[View the full Benchmark Report](Benchmark-Report)**
 
